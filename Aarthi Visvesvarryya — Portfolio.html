@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aarthi Visvesvarryya — Computer Science student</title>
+<meta name="claude:search" content="Personal portfolio of Aarthi Visvesvarryya, a third-year computer science student interested in AI and data science. A single editorial page with a large serif name, about, skills, projects and certifications, in ivory and forest green. Also known as a student resume site or developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ea; --bg2:#ebe8da; --ink:#242622; --soft:#5d6259; --green:#1f3d2f; --sage:#9fb09a; --line:rgba(36,38,34,.18); --clay:#a8794f; --on-green:#f6f3ea;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#121a15;--bg2:#1a251e;--ink:#ebe8dc;--soft:#a3a99c;--green:#0d1510;--sage:#7e9378;--line:rgba(235,232,220,.2);--clay:#c99a6e;--on-green:#ebe8dc;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#121a15;--bg2:#1a251e;--ink:#ebe8dc;--soft:#a3a99c;--green:#0d1510;--sage:#7e9378;--line:rgba(235,232,220,.2);--clay:#c99a6e;--on-green:#ebe8dc;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--clay);outline-offset:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;letter-spacing:-.02em}
+
+/* nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+nav .mark{font-family:var(--serif);font-size:1.15rem;text-decoration:none}
+nav ul{display:flex;gap:clamp(14px,3vw,34px);list-style:none;margin:0;padding:0;font-size:.95rem}
+nav ul a{text-decoration:none;color:var(--soft);transition:color .2s}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:560px){nav ul li:nth-child(n+4){display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(56px,10vw,120px) 0 clamp(56px,8vw,96px)}
+.contours{position:absolute;right:-8%;top:-6%;width:min(78vw,820px);height:auto;color:var(--sage);opacity:.55;pointer-events:none}
+.contours ellipse{fill:none;stroke:currentColor;stroke-width:1;transform-origin:50% 50%}
+.contours g{animation:drift 60s ease-in-out infinite alternate;transform-origin:50% 50%}
+@keyframes drift{to{transform:rotate(7deg) scale(1.03)}}
+.hero .wrap{position:relative}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:.95rem;color:var(--soft);margin-bottom:clamp(28px,5vw,56px)}
+.dot{width:9px;height:9px;border-radius:50%;background:#4f8a5f;box-shadow:0 0 0 0 rgba(79,138,95,.5);animation:pulse 2.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(79,138,95,0)}100%{box-shadow:0 0 0 0 rgba(79,138,95,0)}}
+h1{font-size:clamp(3.4rem,13.5vw,12rem);line-height:.88;font-variation-settings:"opsz" 144;color:var(--green)}
+:root[data-theme="dark"] h1{color:var(--ink)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) h1{color:var(--ink)}}
+h1 span{display:block}
+h1 span+span{margin-left:clamp(24px,9vw,150px);font-style:italic;font-weight:300}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);margin-top:clamp(40px,7vw,88px);align-items:end}
+.intro p{margin:0;max-width:34em;font-size:1.12rem;color:var(--soft)}
+.intro p b{color:var(--ink);font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:flex-end}
+.btn{display:inline-block;padding:15px 28px;border:1px solid var(--green);text-decoration:none;font-weight:500;font-size:.98rem;transition:background .25s,color .25s,transform .25s}
+.btn.solid{background:var(--green);color:var(--on-green)}
+.btn.solid:hover{background:transparent;color:var(--green)}
+.btn.ghost{color:var(--green)}
+.btn.ghost:hover{background:var(--green);color:var(--on-green)}
+:root[data-theme="dark"] .btn{border-color:var(--sage)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn{border-color:var(--sage)}:root:not([data-theme="light"]) .btn.solid{background:var(--sage);color:#121a15}:root:not([data-theme="light"]) .btn.ghost{color:var(--ink)}}
+@media(max-width:760px){.intro{grid-template-columns:1fr}.btns{justify-content:flex-start}}
+
+/* sections */
+section{padding:clamp(64px,9vw,128px) 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(160px,1fr) 3fr;gap:clamp(24px,5vw,80px)}
+.split>h2{font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.1;position:sticky;top:96px;align-self:start}
+@media(max-width:760px){.split{grid-template-columns:1fr}.split>h2{position:static}}
+.lede{font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,2.8vw,2.2rem);line-height:1.3;margin:0 0 56px;max-width:26em;letter-spacing:-.01em}
+.ledger{margin:0}
+.ledger div{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:24px;padding:20px 0;border-top:1px solid var(--line)}
+.ledger div:last-child{border-bottom:1px solid var(--line)}
+.ledger dt{color:var(--soft);font-size:.95rem}
+.ledger dd{margin:0}
+.ledger small{display:block;color:var(--soft);font-size:.92rem}
+@media(max-width:560px){.ledger div{grid-template-columns:1fr;gap:4px}}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:40px 32px}
+.skills h3{font-size:1.35rem;font-weight:400;margin-bottom:14px;color:var(--green)}
+:root[data-theme="dark"] .skills h3{color:var(--sage)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .skills h3{color:var(--sage)}}
+.skills ul{list-style:none;margin:0;padding:0}
+.skills li{padding:7px 0;border-top:1px solid var(--line)}
+
+/* projects */
+.project{display:grid;grid-template-columns:1fr minmax(0,1.3fr);gap:clamp(20px,5vw,72px);padding:44px 0;border-top:1px solid var(--line);transition:padding-left .35s}
+.project:last-child{border-bottom:1px solid var(--line)}
+.project:hover{padding-left:14px}
+.project h3{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.1}
+.project .tech{color:var(--clay);margin-top:10px;font-size:.98rem}
+.project p{margin:0 0 22px;color:var(--soft);max-width:32em}
+.link{font-weight:500;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px;transition:color .2s}
+.link:hover{color:var(--clay)}
+.note{color:var(--soft);font-size:.92rem;margin-left:12px}
+@media(max-width:760px){.project{grid-template-columns:1fr}}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:48px 40px}
+.certs h3{font-size:1.5rem;font-weight:400;padding-bottom:12px;border-bottom:1px solid var(--ink);margin-bottom:6px}
+.certs ul{list-style:none;margin:0;padding:0}
+.certs li{padding:11px 0;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.45}
+
+/* contact */
+footer{background:var(--green);color:var(--on-green);padding:clamp(72px,10vw,140px) 0 40px}
+footer h2{font-size:clamp(2.6rem,8vw,6.5rem);line-height:.98;max-width:11em}
+footer h2 em{font-style:italic;color:var(--sage)}
+.contact{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:56px;font-size:1.05rem}
+.contact a{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px;opacity:.92;transition:opacity .2s,color .2s}
+.contact a:hover{opacity:1;color:var(--sage)}
+.fine{margin-top:96px;padding-top:20px;border-top:1px solid rgba(246,243,234,.22);font-size:.88rem;opacity:.7;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.contours g,.dot{animation:none}.project{transition:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="mark" href="#top">Aarthi V.</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <svg class="contours" viewBox="0 0 800 800" aria-hidden="true">
+    <g>
+      <ellipse cx="400" cy="400" rx="380" ry="300" transform="rotate(-18 400 400)"/>
+      <ellipse cx="410" cy="395" rx="330" ry="255" transform="rotate(-14 400 400)"/>
+      <ellipse cx="420" cy="392" rx="280" ry="212" transform="rotate(-9 400 400)"/>
+      <ellipse cx="428" cy="392" rx="230" ry="170" transform="rotate(-4 400 400)"/>
+      <ellipse cx="434" cy="394" rx="180" ry="130" transform="rotate(2 400 400)"/>
+      <ellipse cx="438" cy="398" rx="130" ry="92" transform="rotate(8 400 400)"/>
+      <ellipse cx="440" cy="402" rx="82" ry="56" transform="rotate(14 400 400)"/>
+      <ellipse cx="440" cy="404" rx="36" ry="24" transform="rotate(20 400 400)"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="status"><span class="dot" aria-hidden="true"></span>Open to internships in AI and data science</div>
+    <h1><span>Aarthi</span><span>Visvesvarryya</span></h1>
+    <div class="intro">
+      <p>I’m a third-year computer science student exploring how <b>AI and data</b> can solve real problems. I’m looking for an internship where I can learn from a working team and contribute.</p>
+      <div class="btns">
+        <a class="btn solid" href="#projects">View projects</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+  <div class="wrap split">
+    <h2>About</h2>
+    <div>
+      <p class="lede">I enjoy understanding how technology works, and then using it to make something useful.</p>
+      <p style="max-width:36em;color:var(--soft);margin:0 0 48px">My interests span artificial intelligence, data science and software development. I’m building a base in Python, databases and web development, and I’m now looking for practical industry experience.</p>
+      <dl class="ledger">
+        <div><dt>University</dt><dd>B.E. Computer Science and Engineering<small>SRM Easwari Engineering College, graduating 2028</small></dd></div>
+        <div><dt>CGPA</dt><dd>7.8</dd></div>
+        <div><dt>School</dt><dd>Padma Seshadri Bala Bhavan Senior Secondary School<small>Class XII: 78%. Class X: 95%</small></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap split">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>C</li></ul></div>
+      <div><h3>Databases</h3><ul><li>MySQL</li><li>SQL</li></ul></div>
+      <div><h3>Web</h3><ul><li>HTML</li><li>CSS</li><li>Flask</li></ul></div>
+      <div><h3>Tools</h3><ul><li>Git</li><li>GitHub</li><li>VS Code</li><li>Jupyter Notebook</li></ul></div>
+      <div><h3>Also</h3><ul><li>Data analysis</li><li>Problem solving</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap split">
+    <h2>Projects</h2>
+    <div>
+      <article class="project">
+        <div><h3>Hospital Management System</h3><div class="tech">Python</div></div>
+        <div>
+          <p>A Python application for managing hospital operations, including patient and record management.</p>
+          <a class="link" href="https://github.com/your-username/hospital-management-system" target="_blank" rel="noopener">View on GitHub</a><span class="note">Link to be added</span>
+        </div>
+      </article>
+      <article class="project">
+        <div><h3>Personal Portfolio Website</h3><div class="tech">HTML, CSS</div></div>
+        <div>
+          <p>A personal portfolio that brings together my projects, skills and background in one place.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap split">
+    <h2>Certifications</h2>
+    <div class="certs">
+      <div><h3>NPTEL</h3><ul>
+        <li>Design and Implementation of Human-Computer Interfaces</li>
+        <li>Management Information Systems</li>
+        <li>Blockchain and its Applications</li></ul></div>
+      <div><h3>Cisco</h3><ul>
+        <li>Python Essentials 1</li>
+        <li>Networking Basics</li>
+        <li>Introduction to Modern AI</li>
+        <li>Security and Connectivity Support</li>
+        <li>CCNA: Introduction to Networks</li>
+        <li>CCNA: Switching, Routing and Wireless Essentials</li></ul></div>
+      <div><h3>DeepLearning.AI</h3><ul>
+        <li>AI Python for Beginners</li></ul></div>
+      <div><h3>Coursera</h3><ul>
+        <li>Getting Started with Microsoft Excel</li>
+        <li>Using Basic Formulas and Functions in Microsoft Excel</li></ul></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let’s talk about an <em>internship.</em></h2>
+    <div class="contact">
+      <a href="mailto:your.email@example.com">your.email@example.com</a>
+      <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="fine"><span>Aarthi Visvesvarryya</span><span>© 2026</span></div>
+  </div>
+</footer>
+</body>
+</html>
